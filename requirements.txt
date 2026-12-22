@@ -1,0 +1,16 @@
+# Core data stack
+numpy==2.5.1
+pandas==3.0.5
+
+# Visualization (seaborn is also used to load the built-in datasets)
+matplotlib==3.11.1
+seaborn==0.13.2
+
+# Notebook environment
+jupyter
+ipykernel
+
+
+
+
+
